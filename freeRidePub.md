@@ -13,6 +13,7 @@ time|long|必填|出发时间unix时间戳,毫秒
 mobile|string|必填|联系电话
 seatCount|int|必填|剩余座位
 orderType|int|必填|订单类型(1:车找人,2:人找车)
+addressType|int|必填|订单地址类型(1:同城顺风车,2:跨城顺风车)
 contact|string|选填|联系人
 mark|string|选填|备注
 ### 3.HTTP返回业务结果
